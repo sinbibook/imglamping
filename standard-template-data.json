@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.19.0",
-    "generatedAt": "2026-12-17T07:08:19.408714898Z",
+    "version": "1.20.0",
+    "generatedAt": "2026-12-17T07:09:18.547210780Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1769,8 +1769,8 @@
                   "title": "NATURE & CAMP",
                   "images": [
                     {
-                      "id": "01a282b4-b281-7f63-bec1-1db486105c6d",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209500-yifjczyqs5.jpg",
+                      "id": "01a282d4-8e9c-7f05-a842-a62bd0aabadf",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797491297516-xdoyat6ebn.jpg",
                       "sortOrder": 0,
                       "description": "",
                       "isSelected": true,
@@ -1793,8 +1793,8 @@
                       "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034"
                     },
                     {
-                      "id": "01a282d4-8e9c-7f05-a842-a62bd0aabadf",
-                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797491297516-xdoyat6ebn.jpg",
+                      "id": "01a282b4-b281-7f63-bec1-1db486105c6d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209500-yifjczyqs5.jpg",
                       "sortOrder": 3,
                       "description": "",
                       "isSelected": true,
