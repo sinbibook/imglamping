@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.22.0",
-    "generatedAt": "2026-12-17T07:10:49.337188317Z",
+    "version": "1.23.0",
+    "generatedAt": "2026-12-17T07:36:49.280509720Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -9,7 +9,7 @@
   "property": {
     "id": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "name": "강화도 아이엠 글램핑",
-    "nameEn": "Ganghwa Aiem Glamping",
+    "nameEn": "Ganghwa Im Glamping",
     "description": "자연 속 캠핑 감성과 펜션의 편안함을 동시에 즐길 수 있는 공간, 아이엠 글램핑입니다.",
     "subtitle": "자연 속 캠핑 감성과 펜션의 편안함을 동시에 즐길 수 있는 공간",
     "address": "인천 강화군 화도면 해안남로 2081 258-1, 258-2, 259, 246-2",
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "imglamping.kr",
-    "realtimeBookingId": "https://map.naver.com/p/entry/place/2032919323",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/9960",
     "ybsId": "78916",
     "tripPropertyId": "9960",
     "partnerType": "distributor_b",
@@ -1459,8 +1459,8 @@
     ],
     "seo": {
       "title": "",
-      "description": "",
-      "keywords": "",
+      "description": "자연 속 캠핑 감성과 펜션의 편안함을 동시에 즐길 수 있는 공간, 아이엠 글램핑입니다.",
+      "keywords": "강화펜션,강화수영장펜션,강화캠핑펜션,강화글램핑펜션,강화바베큐펜션,강화도펜션,강화도수영장펜션,강화도캠핑펜션,강화도글램핑펜션,강화도바베큐펜션,인천펜션,인천수영장펜션,인천캠핑펜션,인천글램핑펜션,인천바베큐펜션",
       "naverSiteVerification": "",
       "googleSiteVerification": ""
     },
@@ -2045,7 +2045,7 @@
             "category": "property_exterior"
           }
         ],
-        "nameEn": "Ganghwa Aiem Glamping"
+        "nameEn": "Ganghwa Im Glamping"
       },
       "roomtypes": [
         {
