@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.14.0",
-    "generatedAt": "2026-12-17T06:55:28.661987909Z",
+    "version": "1.15.0",
+    "generatedAt": "2026-12-17T06:57:06.713171213Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1806,7 +1806,16 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ]
+                "images": [
+                  {
+                    "id": "01a282ca-4964-7355-9f99-a2751ad1cbdf",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/reservation_hero/1797490624549-56g4hva3gq.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ]
               },
               "about": {
                 "title": "",
@@ -1889,7 +1898,116 @@
       },
       "property": {
         "name": "강화도 아이엠 글램핑",
-        "images": [ ],
+        "images": [
+          {
+            "id": "01a282ca-49b3-7ba5-a545-02a9acb6c90f",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_thumbnail/1797490624535-1nq66l4is7.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_thumbnail"
+          },
+          {
+            "id": "01a282ca-4932-73d5-af9b-a6ad5469f5a4",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624544-o2nlyiohlo.jpg",
+            "sortOrder": 0,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-4a2f-7641-9e2d-a1971638e52c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624549-vmgc6dgftl.jpg",
+            "sortOrder": 1,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-4954-792f-a587-f8cd37df996c",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624545-lg6x2bqj51.jpg",
+            "sortOrder": 2,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-49b5-7434-95c9-e3dd86954261",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624534-2azkor00ut.jpg",
+            "sortOrder": 3,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-4a6f-7a7e-9b87-ba3efb945c34",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624542-f0jmzus7bb.jpg",
+            "sortOrder": 4,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-495f-79b1-b803-7dedb01a113d",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624534-7rl9deizlw.jpg",
+            "sortOrder": 5,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-4964-7d7c-ac3a-19e0c3556ca5",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624538-65go8u98to.jpg",
+            "sortOrder": 6,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-49f8-7924-9b84-96411278d934",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624549-t41a6q9a1e.jpg",
+            "sortOrder": 7,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-49fd-7abf-aed8-e7ea1472fdd7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624553-75ejn50nyt.jpg",
+            "sortOrder": 8,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-49c4-7469-bda5-a979c2fa6cdc",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624541-8l79halvvz.jpg",
+            "sortOrder": 9,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          },
+          {
+            "id": "01a282ca-4970-749b-b782-381c5c3811b7",
+            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/property_exterior/1797490624546-dlnuaub8jk.jpg",
+            "sortOrder": 10,
+            "description": "",
+            "isSelected": true,
+            "blockId": null,
+            "category": "property_exterior"
+          }
+        ],
         "nameEn": "Ganghwa Aiem Glamping"
       },
       "roomtypes": [
