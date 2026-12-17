@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-17T06:07:36.524234563Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-17T06:29:11.859387596Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -22,8 +22,8 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 21시 00분\n※ 21시 이후 입실 시 사전 문의 부탁드립니다.",
-    "usageGuide": "- 반려동물 동반 입실은 불가합니다.\n- 펜션 내 전구역, 전객실 금연 입니다(흡연부스에서만 흡연 가능)\n- 펜션 내외 폭죽 및 개인 화기 사용은 불가합니다 (부르스타,구이바다,버너,토치,장작,숯,전기그릴 등)\n- 추가 이불 제공은 불가합니다.\n- 보호자 동반 없이 미성년자는 이용이 불가합니다. \n- 모든 추가요금은 현장 결제입니다. \n- 당일 방문자는 객실 이용이 불가합니다. \n- 글램핑 특성 상 방음에 취약하여 소음에 민감하신 고객은 신중한 예약을 부탁드립니다. \n- 지나친 음주 및 고성방가는 삼가 주시기 바랍니다.\n- 22시 이후 매너타임을 반드시 지켜주시기 바랍니다(1차 경고,2차 강제퇴실)\n- 온수 사용 후 바로 따뜻한 물이 나오지 않을 수 있으며, 저장식 탱크의 온수 150L가 소진될 경우 재가열될 때까지 약 100분 정도 소요되고 있습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 21시 00분\n※ 21시 이후 입실 시 사전 문의 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 17세 이상\n- 아동: 13개월 이상~17세 미만\n- 유아: 13개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 30,000원, 아동 1인 20,000원, 유아 1인 20,000원\n(1박기준/현장결제)\n※ 한 팀 2객실 이상 예약 불가, 직계가족은 4인까지 예약 가능합니다.\n※ 가족이 아닌 일행 성인 3인 이상은 예약 및 입실이 불가합니다.\n※ 최대인원 초과입실 불가합니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 바비큐 형태: 숯불 / 전기그릴(기상 악화 시)\n- 제공 구성: 숯+그릴 / 전기그릴\n- 이용 요금: 숯불 1SET (2~4인) 30,000원 (1박기준/현장결제)\n- 전기그릴: 2~4인 20,000원 (1박 기준/현장 결제)\n- 신청 시간: 17:00 ~ 20:00\n- 이용 시간: 17:00 ~ 22:00\n- 준비 소요 시간: 30분\n※ 기상 악화 시 숯불은 불가하며, 전기그릴로 이용 가능합니다.\n※ 숯, 가스버너, 전기그릴 등 개인 화기는 지참이 절대 불가합니다.\n※ 22시 이후 야외 및 바비큐장 이용 시 소음 발생에 주의해 주시기 바랍니다. (2회 이상 민원 발생 시 강제 퇴실 조치)\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 기간: 4월~11월\n- 온도: 미온수\n- 이용 요금: 무료\n- 이용 시간: 15:00~19:00\n- 이용 복장: 수영복, 래시가드 가능(면티, 면바지는 불가)\n- 수영장 크기: 15m x 6m x 1.1m\n- 우천 시 이용 가능\n※ 아이엠 스파펜션과 공동으로 사용하는 수영장입니다.\n※ 수영장에서 절대 뛰거나 다이빙은 금지입니다.\n※ 음주 후 수영장 이용은 절대 불가합니다.\n※ 어린이는 반드시 보호자와 함께 입수합니다.\n※ 별도의 안전요원이 없으므로 이용 시 반드시 보호자께서 관찰 및 보호해 주시기 바랍니다.\n※ 부주의로 인한 안전사고 발생 시 민/형사상 책임을 지지 않습니다.\n\n[불멍]\n- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 제공 구성: 화로대+장작 1망\n- 요금: 30,000원 (1박 기준/현장 결제)\n- 추가 장작: 10,000원\n- 준비 소요 시간: 30분\n- 신청 시간: 17:00~21:00\n- 이용 시간: ~21:00\n- 개인 불멍 용품(화로대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천/강풍 시 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인 계정 필요\n\n[주변 여행지]\n- 동막해변 차량 8분\n- 강화 갯벌센터 차량 6분\n- 강화성박물관 차량 17분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 1객실당 1대 가능\n- 위치: 글램핑 바로 앞\n- 전기차 충전기 이용 불가",
-    "reservationGuide": "- 반려동물 동반 입실은 불가합니다.\n- 펜션 내 전구역, 전객실 금연 입니다(흡연부스에서만 흡연 가능)\n- 펜션 내외 폭죽 및 개인 화기 사용은 불가합니다 (부르스타,구이바다,버너,토치,장작,숯,전기그릴 등)\n- 추가 이불 제공은 불가합니다.\n- 보호자 동반 없이 미성년자는 이용이 불가합니다. \n- 모든 추가요금은 현장 결제입니다. \n- 당일 방문자는 객실 이용이 불가합니다. \n- 글램핑 특성 상 방음에 취약하여 소음에 민감하신 고객은 신중한 예약을 부탁드립니다. \n- 지나친 음주 및 고성방가는 삼가 주시기 바랍니다.\n- 22시 이후 매너타임을 반드시 지켜주시기 바랍니다(1차 경고,2차 강제퇴실)\n- 온수 사용 후 바로 따뜻한 물이 나오지 않을 수 있으며, 저장식 탱크의 온수 150L가 소진될 경우 재가열될 때까지 약 100분 정도 소요되고 있습니다.",
+    "usageGuide": "[공지사항]\n- 반려동물 동반 입실은 불가합니다.\n- 펜션 내 전구역, 전객실 금연 입니다(흡연부스에서만 흡연 가능)\n- 펜션 내외 폭죽 및 개인 화기 사용은 불가합니다 (부르스타,구이바다,버너,토치,장작,숯,전기그릴 등)\n- 추가 이불 제공은 불가합니다.\n- 보호자 동반 없이 미성년자는 이용이 불가합니다. \n- 모든 추가요금은 현장 결제입니다. \n- 당일 방문자는 객실 이용이 불가합니다.\n- 글램핑 특성 상 방음에 취약하여 소음에 민감하신 고객은 신중한 예약을 부탁드립니다. \n- 지나친 음주 및 고성방가는 삼가 주시기 바랍니다.\n- 22시 이후 매너타임을 반드시 지켜주시기 바랍니다(1차 경고,2차 강제퇴실)\n- 온수 사용 후 바로 따뜻한 물이 나오지 않을 수 있으며, 저장식 탱크의 온수 150L가 소진될 경우 재가열될 때까지 약 100분 정도 소요되고 있습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 21시 00분\n※ 21시 이후 입실 시 사전 문의 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 17세 이상\n- 아동: 13개월 이상~17세 미만\n- 유아: 13개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 한 팀 2객실 이상 예약 불가, 직계가족은 4인까지 예약 가능합니다.\n※ 가족이 아닌 일행 성인 3인 이상은 예약 및 입실이 불가합니다.\n※ 최대인원 초과입실 불가합니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 바비큐 형태: 숯불 / 전기그릴(기상 악화 시)\n- 제공 구성: 숯+그릴 / 전기그릴\n- 이용 요금: 숯불 1SET (2~4인) 30,000원 (1박기준/현장결제)\n- 전기그릴: 2~4인 20,000원 (1박 기준/현장 결제)\n- 신청 시간: 17:00 ~ 20:00\n- 이용 시간: 17:00 ~ 22:00\n- 준비 소요 시간: 30분\n※ 기상 악화 시 숯불은 불가하며, 전기그릴로 이용 가능합니다.\n※ 숯, 가스버너, 전기그릴 등 개인 화기는 지참이 절대 불가합니다.\n※ 22시 이후 야외 및 바비큐장 이용 시 소음 발생에 주의해 주시기 바랍니다. (2회 이상 민원 발생 시 강제 퇴실 조치)\n\n[공용수영장]\n- 이용 객실: 전 객실\n- 운영 기간: 4월~11월\n- 온도: 미온수\n- 이용 요금: 무료\n- 이용 시간: 15:00~19:00\n- 이용 복장: 수영복, 래시가드 가능(면티, 면바지는 불가)\n- 수영장 크기: 15m x 6m x 1.1m\n- 우천 시 이용 가능\n※ 아이엠 스파펜션과 공동으로 사용하는 수영장입니다.\n※ 수영장에서 절대 뛰거나 다이빙은 금지입니다.\n※ 음주 후 수영장 이용은 절대 불가합니다.\n※ 어린이는 반드시 보호자와 함께 입수합니다.\n※ 별도의 안전요원이 없으므로 이용 시 반드시 보호자께서 관찰 및 보호해 주시기 바랍니다.\n※ 부주의로 인한 안전사고 발생 시 민/형사상 책임을 지지 않습니다.\n\n[불멍]\n- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 제공 구성: 화로대+장작 1망\n- 요금: 30,000원 (1박 기준/현장 결제)\n- 추가 장작: 10,000원\n- 준비 소요 시간: 30분\n- 신청 시간: 17:00~21:00\n- 이용 시간: ~21:00\n- 개인 불멍 용품(화로대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천/강풍 시 이용 불가\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인 계정 필요\n\n[주변 여행지]\n- 동막해변 차량 8분\n- 강화 갯벌센터 차량 6분\n- 강화성박물관 차량 17분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 1객실당 1대 가능\n- 위치: 글램핑 바로 앞\n- 전기차 충전기 이용 불가",
+    "reservationGuide": "- 반려동물 동반 입실은 불가합니다.\n- 펜션 내 전구역, 전객실 금연 입니다(흡연부스에서만 흡연 가능)\n- 펜션 내외 폭죽 및 개인 화기 사용은 불가합니다 (부르스타,구이바다,버너,토치,장작,숯,전기그릴 등)\n- 추가 이불 제공은 불가합니다.\n- 보호자 동반 없이 미성년자는 이용이 불가합니다. \n- 모든 추가요금은 현장 결제입니다. \n- 당일 방문자는 객실 이용이 불가합니다.\n- 글램핑 특성 상 방음에 취약하여 소음에 민감하신 고객은 신중한 예약을 부탁드립니다. \n- 지나친 음주 및 고성방가는 삼가 주시기 바랍니다.\n- 22시 이후 매너타임을 반드시 지켜주시기 바랍니다(1차 경고,2차 강제퇴실)\n- 온수 사용 후 바로 따뜻한 물이 나오지 않을 수 있으며, 저장식 탱크의 온수 150L가 소진될 경우 재가열될 때까지 약 100분 정도 소요되고 있습니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "imglamping.kr",
@@ -353,7 +353,7 @@
           {
             "id": "01a0ebf7-5f35-7d9a-adfd-d6b163ede381",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/JKFloPT7pUXx.jpg",
-            "sortOrder": 0,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -363,7 +363,7 @@
           {
             "id": "01a0ebf7-5f35-7f83-8f68-efbd7526842e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/3Q9qxkE74Irz.jpg",
-            "sortOrder": 0,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -371,7 +371,7 @@
           {
             "id": "01a0ebf7-5f35-7f9a-80be-c6844adb7536",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/lWuPgs2zQJG4.jpg",
-            "sortOrder": 1,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -379,7 +379,7 @@
           {
             "id": "01a0ebf7-5f36-7038-9b2f-da7f49788e70",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/qXW8YxuLZGD4.jpg",
-            "sortOrder": 2,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -387,7 +387,7 @@
           {
             "id": "01a0ebf7-5f36-7063-879b-8e9d236d3195",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/TfQ1HnCDM5sg.jpg",
-            "sortOrder": 3,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -395,7 +395,7 @@
           {
             "id": "01a0ebf7-5f36-70ab-bea9-d75f8f5a5e6b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/HVT9Qsu4rfKW.jpg",
-            "sortOrder": 4,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -403,7 +403,7 @@
           {
             "id": "01a0ebf7-5f36-70f7-ae70-d5097cd7e1a2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/Ic3eOyEaHvsq.jpg",
-            "sortOrder": 5,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -411,7 +411,7 @@
           {
             "id": "01a0ebf7-5f36-7134-88ab-a56b9a240385",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/DdxAEsn71m5I.jpg",
-            "sortOrder": 6,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -419,7 +419,7 @@
           {
             "id": "01a0ebf7-5f36-715e-9cf3-3dedf1826463",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/nGvNQKo0hD1F.jpg",
-            "sortOrder": 7,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -427,7 +427,7 @@
           {
             "id": "01a0ebf7-5f36-7176-85fc-3813460ecce2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/GFEuSVHT8ekB.jpg",
-            "sortOrder": 8,
+            "sortOrder": 10,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -435,7 +435,7 @@
           {
             "id": "01a0ebf7-5f36-71bb-8dbd-4241273ea23d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/SZyf62pdDAkj.jpg",
-            "sortOrder": 9,
+            "sortOrder": 11,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -525,9 +525,9 @@
         {
           "thumbnail": [
             {
-              "id": "01a273e5-4170-73dd-bf56-496d4eb4cdb8",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/Q4Esz05h6Nwg.jpg",
-              "sortOrder": 3,
+              "id": "01a282ac-5047-7388-a754-577183791ee2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/oQLlCtJge3Af.jpg",
+              "sortOrder": 12,
               "description": "",
               "isSelected": true,
               "blockId": null
@@ -535,81 +535,81 @@
           ],
           "interior": [
             {
-              "id": "01a273e5-4170-7433-840f-2cf9ed34805e",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/bc7Hy1mjAYB4.jpg",
-              "sortOrder": 4,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7463-9a77-fa94b3b22df3",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/UfNbC0GrDh1z.jpg",
-              "sortOrder": 5,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7498-a5f5-e06074d29e01",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/x71vChu2B8UN.jpg",
-              "sortOrder": 6,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7533-b9bf-c0b6459854d3",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/yskWT3OhHxmi.jpg",
-              "sortOrder": 7,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7560-997d-e7fa1c2c8784",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/kiG9Ada6PjbQ.jpg",
-              "sortOrder": 8,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7590-a9b5-f6144cc35666",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/rsUfA5S21FxX.jpg",
-              "sortOrder": 9,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-75d2-8554-3f5ffcc1f22f",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/Wwzd3mpN6tKx.jpg",
-              "sortOrder": 10,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7610-82e3-35aa0b6859a0",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/ny7jSL3HZabU.jpg",
-              "sortOrder": 11,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7634-9c11-867426014877",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/Wno2Ey6xvML4.jpg",
-              "sortOrder": 12,
-              "description": "",
-              "isSelected": true,
-              "blockId": null
-            },
-            {
-              "id": "01a273e5-4170-7646-8b43-7fa00a7eb42f",
-              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/09/29/3GXcpfxjJnbB.jpg",
+              "id": "01a282ac-5047-7398-8796-54bcc4da15b8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/3U7zWLqZ8Ewc.jpg",
               "sortOrder": 13,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-73a6-9891-3fc51831074c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/hI2XOK4giHe1.jpg",
+              "sortOrder": 14,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-73d0-86b3-1931ad91eea5",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/DqRZgvzMJfrb.jpg",
+              "sortOrder": 15,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-73e8-bda8-27daad79ebb8",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/hW5v4tP23Aby.jpg",
+              "sortOrder": 16,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-73f8-9927-fe918497d0b1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/lON9PHJAs6k7.jpg",
+              "sortOrder": 17,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-7414-8386-0d144e4dfbe2",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/LmRwIOSQYdrt.jpg",
+              "sortOrder": 18,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-7424-9c5f-21aead5c309c",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/kcSxTXwWUJVb.jpg",
+              "sortOrder": 19,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-7434-a099-92ddb3e27128",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/6S4WwNEbcHvF.jpg",
+              "sortOrder": 20,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-7443-98b2-78454163c6b1",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/AYQMN9lS7Vuj.jpg",
+              "sortOrder": 21,
+              "description": "",
+              "isSelected": true,
+              "blockId": null
+            },
+            {
+              "id": "01a282ac-5047-7451-8f3a-b04e518d386e",
+              "url": "https://bookingplay-media.s3.amazonaws.com/room_images/2026/12/17/Gn57dO1XivCR.jpg",
+              "sortOrder": 22,
               "description": "",
               "isSelected": true,
               "blockId": null
@@ -1806,10 +1806,10 @@
               },
               "about": [
                 {
-                  "title": "",
+                  "title": "NATURE & CAMP",
                   "images": [ ],
                   "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034",
-                  "description": ""
+                  "description": "계절마다 달라지는 자연의 풍경을 바라보며\n따스한 햇살 아래 여유로운 오후를 만끽하고,\n어느덧 해가 저물면 모닥불 앞에 둘러앉아\n강화도 아이엠 글램핑만의 낭만을 즐기며 소중한 사람과 느긋한 시간을 보내세요."
                 }
               ]
             }
