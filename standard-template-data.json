@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-17T06:03:09.708353133Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-17T06:07:36.524234563Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1645,7 +1645,7 @@
                 "description": " "
               },
               "essence": {
-                "title": "",
+                "title": "따스한 햇살과 산들바람이 머무는 자연 속에서 조금은 느긋한 하루를 보내세요.",
                 "images": [
                   {
                     "id": "01a2828d-4884-75fa-98ba-fb1d72ccfb3b",
@@ -1674,7 +1674,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": " "
+                "description": " STAY IN NATURE"
               },
               "gallery": {
                 "title": "",
