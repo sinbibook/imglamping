@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.16.0",
-    "generatedAt": "2026-12-17T06:57:39.330961418Z",
+    "version": "1.17.0",
+    "generatedAt": "2026-12-17T06:59:24.560257162Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1649,7 +1649,16 @@
             {
               "hero": {
                 "title": "",
-                "images": [ ]
+                "images": [
+                  {
+                    "id": "01a282cc-6548-78f3-9571-53ff40cc55b5",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/directions_hero/1797490762790-capeimh513.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ]
               },
               "notice": {
                 "title": "",
@@ -1819,7 +1828,32 @@
               },
               "about": {
                 "title": "",
-                "images": [ ],
+                "images": [
+                  {
+                    "id": "01a282cc-6548-7d90-873b-60f48b030169",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/reservation_about/1797490762798-4yvlwfg8vd.jpg",
+                    "sortOrder": 0,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a282cc-6585-7879-9172-356d0c5ec6da",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/reservation_about/1797490762798-hpm8c8aocq.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
+                    "id": "01a282cc-653d-7650-a937-bdd07dc7c870",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/reservation_about/1797490762789-9gtswy1lip.jpg",
+                    "sortOrder": 2,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  }
+                ],
                 "description": ""
               }
             }
