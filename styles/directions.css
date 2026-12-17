@@ -122,6 +122,11 @@ body {
   pointer-events: auto;
 }
 
+.direction .arrow2 [role="button"][aria-disabled="true"] {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
 .direction .bg-child {
   align-self: stretch;
   display: flex;

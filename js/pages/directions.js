@@ -145,16 +145,32 @@
     // con-2 Hero Slider (.bg-slides crossfade + auto-rotate)
     // main.html의 initCon1HeroSlider와 동일 로직
     // ==========================================
+    var disposeCon2HeroSlider = null;
+
     function initCon2HeroSlider() {
+        if (disposeCon2HeroSlider) {
+            disposeCon2HeroSlider();
+            disposeCon2HeroSlider = null;
+        }
+
         var con2 = document.querySelector('.direction .con-2');
         if (!con2) return;
         var slides = con2.querySelectorAll('.bg-slide');
-        if (slides.length === 0) return;
-
         var currentEl = con2.querySelector('.arrow-num-current');
         var totalEl = con2.querySelector('.arrow-num-total');
         var prevBtn = con2.querySelector('.arrow-prev');
         var nextBtn = con2.querySelector('.arrow-next');
+        var disableArrows = slides.length <= 1 && Boolean(con2.querySelector(
+            '[data-reservation-hero-images], [data-directions-images]'
+        ));
+
+        [prevBtn, nextBtn].forEach(function(button) {
+            if (!button || !button.hasAttribute('aria-disabled')) return;
+            button.setAttribute('aria-disabled', String(disableArrows));
+            button.tabIndex = disableArrows ? -1 : 0;
+        });
+
+        if (slides.length === 0) return;
 
         var current = 0;
         var total = slides.length;
@@ -196,21 +212,28 @@
             el.addEventListener('click', function() {
                 goTo(current + delta);
                 startAuto();
-            });
+            }, { signal: arrowListeners.signal });
             el.addEventListener('keydown', function(e) {
                 if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault();
                     goTo(current + delta);
                     startAuto();
                 }
-            });
+            }, { signal: arrowListeners.signal });
         }
 
+        render();
+        if (disableArrows) return;
+
+        var arrowListeners = new AbortController();
         bindArrow(prevBtn, -1);
         bindArrow(nextBtn, 1);
-
-        render();
         startAuto();
+
+        disposeCon2HeroSlider = function() {
+            arrowListeners.abort();
+            stopAuto();
+        };
     }
 
     // DOM ready event

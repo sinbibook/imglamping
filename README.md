@@ -1,1 +1,1 @@
-# imglamping
+# template-fullpage-visual
