@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-17T06:29:11.859387596Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-17T06:33:31.966912093Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1807,7 +1807,40 @@
               "about": [
                 {
                   "title": "NATURE & CAMP",
-                  "images": [ ],
+                  "images": [
+                    {
+                      "id": "01a282b4-b281-7f63-bec1-1db486105c6d",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209500-yifjczyqs5.jpg",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034"
+                    },
+                    {
+                      "id": "01a282b4-b36e-7f89-883d-096d1907630a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209497-m6fcao9cj9.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034"
+                    },
+                    {
+                      "id": "01a282b4-b3db-7b95-8eca-867f1b8f2a48",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209490-tzelsos8rr.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034"
+                    },
+                    {
+                      "id": "01a282b4-b267-7f4f-981c-a874965d5329",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_about/1797489209490-zrn3hdgpwv.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034"
+                    }
+                  ],
                   "blockId": "a11d27b3-7c66-4721-88a1-7e91eb569034",
                   "description": "계절마다 달라지는 자연의 풍경을 바라보며\n따스한 햇살 아래 여유로운 오후를 만끽하고,\n어느덧 해가 저물면 모닥불 앞에 둘러앉아\n강화도 아이엠 글램핑만의 낭만을 즐기며 소중한 사람과 느긋한 시간을 보내세요."
                 }
