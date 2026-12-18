@@ -122,11 +122,6 @@ body {
   pointer-events: auto;
 }
 
-.direction .arrow2 [role="button"][aria-disabled="true"] {
-  opacity: 0.4;
-  pointer-events: none;
-}
-
 .direction .bg-child {
   align-self: stretch;
   display: flex;
@@ -189,6 +184,10 @@ body {
   box-sizing: border-box;
   max-width: 100%;
   font-size: 20px;
+}
+
+.direction .arrow-container[data-hero-slider-controls][hidden] {
+  display: none;
 }
 
 .direction .arrow2 {

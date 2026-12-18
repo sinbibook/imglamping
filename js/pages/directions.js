@@ -160,15 +160,9 @@
         var totalEl = con2.querySelector('.arrow-num-total');
         var prevBtn = con2.querySelector('.arrow-prev');
         var nextBtn = con2.querySelector('.arrow-next');
-        var disableArrows = slides.length <= 1 && Boolean(con2.querySelector(
-            '[data-reservation-hero-images], [data-directions-images]'
-        ));
-
-        [prevBtn, nextBtn].forEach(function(button) {
-            if (!button || !button.hasAttribute('aria-disabled')) return;
-            button.setAttribute('aria-disabled', String(disableArrows));
-            button.tabIndex = disableArrows ? -1 : 0;
-        });
+        var controls = con2.querySelector('[data-hero-slider-controls]');
+        var hideControls = controls && slides.length <= 1;
+        if (controls) controls.hidden = hideControls;
 
         if (slides.length === 0) return;
 
@@ -223,7 +217,7 @@
         }
 
         render();
-        if (disableArrows) return;
+        if (hideControls) return;
 
         var arrowListeners = new AbortController();
         bindArrow(prevBtn, -1);
