@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.49.0",
-    "generatedAt": "2026-12-18T08:22:16.340728453Z",
+    "version": "1.50.0",
+    "generatedAt": "2026-12-18T08:32:49.180937883Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -1730,8 +1730,8 @@
                     "blockId": null
                   },
                   {
-                    "id": "01a2827b-353b-733d-997b-267e966e33bc",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_hero/1797485441630-aqiropobgd.jpg",
+                    "id": "01a28848-4274-7205-a92e-f6e1d7bcc2c1",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a2827b-2cf2-75aa-a732-6ddc2b206f9d/main_hero/1797582766260-ymmyak0r8t.jpg",
                     "sortOrder": 7,
                     "description": "",
                     "isSelected": true,
