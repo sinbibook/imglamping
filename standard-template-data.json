@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.65.0",
-    "generatedAt": "2026-12-31T02:40:46.398265533Z",
+    "version": "1.66.0",
+    "generatedAt": "2026-12-31T05:13:53.964654056Z",
     "templateType": "fullpage_mood",
     "propertyId": "3b28f5bd-d461-4292-b1a4-91356653875b",
     "homepageId": "01a2827b-2cf2-75aa-a732-6ddc2b206f9d"
@@ -77,44 +77,11 @@
     },
     "facilities": [
       {
-        "id": "f83bfd58-f702-4c9b-af9d-154200ac8abf",
-        "name": "공용 미온수수영장",
-        "description": "",
-        "usageGuide": "- 아이엠 스파펜션과 공동 사용 수영장  \n- 이용 요금 :  무료\n- 수심 : 15m x 6m x 1.1m\n- 이용시간 : 오후3시 (입실 후)~오후 7시까지 \n- 이용복장 : 수영복,래쉬가드 가능 / 면티,면바지는 불가\n\n※ 수영장 이용시 주의사항\n· 수영장에서 절대 뛰거나 다이빙은 금지입니다.\n· 음주 후 수영장 이용은 절대 불가합니다.\n· 어린이는 반드시 보호자와 함께 입수합니다.\n· 별도의 안전요원이 없으므로 이용시 반드시 부모님이 관찰 보호해주시기 바랍니다.\n· 안전사고의 발생시 민/형사 책임을 지지 않습니다.",
-        "displayOrder": 0,
-        "images": [
-          {
-            "id": "01a0ec10-234b-7343-a719-e09df99e1c38",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/f83bfd58-f702-4c9b-af9d-154200ac8abf/main/1790666875229-vscbbxbt9o.jpg",
-            "sortOrder": 0,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a0ec10-22b2-77ac-b536-5a0ab661a77a",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/f83bfd58-f702-4c9b-af9d-154200ac8abf/main/1790666875234-dokkxmun5u.jpg",
-            "sortOrder": 1,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          },
-          {
-            "id": "01a0ec10-2302-7a9c-b5c2-808003258b7f",
-            "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/facility/f83bfd58-f702-4c9b-af9d-154200ac8abf/main/1790666875226-83xhs47y78.jpg",
-            "sortOrder": 2,
-            "description": "",
-            "isSelected": true,
-            "blockId": null
-          }
-        ]
-      },
-      {
         "id": "7a3f4cb2-b223-4ed3-ba36-67fc55a831f1",
         "name": "공용수영장",
         "description": "",
         "usageGuide": "[공용 수영장(냉수)]\n- 운영 기간: 7월 말~8월 말\n- 이용 시간: 15:00~19:00\n- 크기: 10m5m1m\n\n[공용 수영장(미온수)]\n- 운영 기간: 5월~10월 (11월~4월 미운영)\n※ 온도: 하절기 29도 / 그 외 32도\n- 이용 시간: 15:00~19:00\n- 크기: 15m x 6m x 1.1m\n- 우천 시 이용 가능\n\n[공통 안내]\n※ 이용 복장: 수영복, 래시가드 (면티, 면바지 불가)\n※ 아이엠 스파펜션/아이엠 글램핑 공동 사용하는 수영장입니다.",
-        "displayOrder": 1,
+        "displayOrder": 0,
         "images": [
           {
             "id": "01a0ec10-2cd5-7352-bdca-5022b942f97b",
@@ -155,7 +122,7 @@
         "name": "개별바베큐",
         "description": "",
         "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 바비큐 형태: 숯불 / 전기그릴(우천 시)\n- 제공 구성: 숯+그릴 / 전기그릴\n- 이용 요금: 숯불 1SET (2~4인) 30,000원 (1박기준/현장결제)\n- 전기그릴: 2~4인 20,000원 (1박 기준/현장 결제)\n- 신청 시간: 17:00 ~ 20:00\n- 이용 시간: 17:00 ~ 22:00\n- 준비 소요 시간: 30분\n※ 우천 시 숯불은 불가하며, 전기그릴로 이용 가능합니다.\n※ 숯, 가스버너, 전기그릴 등 개인 화기는 지참이 절대 불가합니다.\n※ 22시 이후 야외 및 바비큐장 이용 시 소음 발생에 주의해 주시기 바랍니다. (2회 이상 민원 발생 시 강제 퇴실 조치)",
-        "displayOrder": 2,
+        "displayOrder": 1,
         "images": [
           {
             "id": "01a0ec12-65a8-740a-aeea-8f7fe85fb530",
@@ -188,7 +155,7 @@
         "name": "불멍",
         "description": "",
         "usageGuide": "- 이용 객실: 전 객실\n- 이용 장소: 텐트 앞\n- 제공 구성: 화로대+장작 1망\n- 요금: 30,000원 (1박 기준/현장 결제)\n- 추가 장작: 10,000원\n- 준비 소요 시간: 30분\n- 신청 시간: 17:00~21:00\n- 이용 시간: ~21:00\n- 개인 불멍 용품(화로대, 연료 등) 지참: 불가\n- 외부 장작 반입: 불가\n※ 우천/강풍 시 이용 불가",
-        "displayOrder": 3,
+        "displayOrder": 2,
         "images": [
           {
             "id": "01a0ec10-2a87-7366-9377-5582caacfd25",
@@ -221,7 +188,7 @@
         "name": "편의 및 주변 시설",
         "description": "",
         "usageGuide": "- 와이파이 보유\n- 화재감지기 보유\n- 일산화탄소감지기 보유\n- 넷플릭스 이용 가능\n※ 넷플릭스 개인 계정 필요\n\n[주변 여행지]\n- 동막해변 차량 8분\n- 강화 갯벌센터 차량 6분\n- 강화성박물관 차량 17분",
-        "displayOrder": 4,
+        "displayOrder": 3,
         "images": [
           {
             "id": "01a0ec10-3031-7197-a007-43023f24a7dd",
@@ -309,7 +276,7 @@
           {
             "id": "01a0ebf7-5f35-7d9a-adfd-d6b163ede381",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/JKFloPT7pUXx.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -319,7 +286,7 @@
           {
             "id": "01a0ebf7-5f35-7f83-8f68-efbd7526842e",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/3Q9qxkE74Irz.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -327,7 +294,7 @@
           {
             "id": "01a0ebf7-5f35-7f9a-80be-c6844adb7536",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/lWuPgs2zQJG4.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -335,7 +302,7 @@
           {
             "id": "01a0ebf7-5f36-7038-9b2f-da7f49788e70",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/qXW8YxuLZGD4.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -343,7 +310,7 @@
           {
             "id": "01a0ebf7-5f36-7063-879b-8e9d236d3195",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/TfQ1HnCDM5sg.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -351,7 +318,7 @@
           {
             "id": "01a0ebf7-5f36-70ab-bea9-d75f8f5a5e6b",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/HVT9Qsu4rfKW.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -359,7 +326,7 @@
           {
             "id": "01a0ebf7-5f36-70f7-ae70-d5097cd7e1a2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/Ic3eOyEaHvsq.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -367,7 +334,7 @@
           {
             "id": "01a0ebf7-5f36-7134-88ab-a56b9a240385",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/DdxAEsn71m5I.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -375,7 +342,7 @@
           {
             "id": "01a0ebf7-5f36-715e-9cf3-3dedf1826463",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/nGvNQKo0hD1F.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -383,7 +350,7 @@
           {
             "id": "01a0ebf7-5f36-7176-85fc-3813460ecce2",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/GFEuSVHT8ekB.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -391,7 +358,7 @@
           {
             "id": "01a0ebf7-5f36-71bb-8dbd-4241273ea23d",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/09/29/SZyf62pdDAkj.jpg",
-            "sortOrder": 11,
+            "sortOrder": 9,
             "description": "",
             "isSelected": true,
             "blockId": null
